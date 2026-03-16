@@ -90,11 +90,5 @@ We welcome contributions! If you find any bugs or have suggestions for improveme
 
 ---
 
-## License
-
-This repository is available under the **MIT License**. You can freely use, modify, and distribute the code in this repository for personal and commercial purposes.
-
----
-
 Feel free to reach out if you need help, have questions, or would like to share your feedback. Happy automating with UiPath!
 
